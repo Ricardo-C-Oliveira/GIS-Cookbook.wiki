@@ -20,6 +20,8 @@ The process to install GIS software in different computers depends heavily on th
 
 **Geoserver**: To get Geoserver on a Mac is easy and hard at the same time, it is easy to [download](http://docs.geoserver.org/latest/en/user/installation/osx_installer.html) Geoserver but it is difficult to find the Java 7 dmg. Hopefully this [link](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html will simplify things a little bit.
 
-####Linux
+####Linux(Ubuntu)
+**QGIS**: On ubuntu it is easy to get both stable and unstable version of QGIS, all you have to do is to edit the `/etc/apt/sources.list` with the proper source from [here](https://www.qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu).
 
+**GDAL/OGR**: The first and easiest way to get GDAL on your Ubuntu box is to use `sudo apt-get install gdal-bin`. However, this may not be helpful if you hoping to use GDAL/OGR for Python development, in this case you may have to build GDAL from source and specify the use of Python bindings. This [blog](https://milkator.wordpress.com/2014/05/06/set-up-gdal-on-ubuntu-14-04/) has a pretty good guide for how to build GDAL from source.
 ####Windows
