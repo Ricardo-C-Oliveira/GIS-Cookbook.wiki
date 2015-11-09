@@ -24,4 +24,8 @@ The process to install GIS software in different computers depends heavily on th
 **QGIS**: On ubuntu it is easy to get both stable and unstable version of QGIS, all you have to do is to edit the `/etc/apt/sources.list` with the proper source from [here](https://www.qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu).
 
 **GDAL/OGR**: The first and easiest way to get GDAL on your Ubuntu box is to use `sudo apt-get install gdal-bin`. However, this may not be helpful if you hoping to use GDAL/OGR for Python development, in this case you may have to build GDAL from source and specify the use of Python bindings. This [blog](https://milkator.wordpress.com/2014/05/06/set-up-gdal-on-ubuntu-14-04/) has a pretty good guide for how to build GDAL from source.
+
 ####Windows
+**QGIS and GDAL/OGR**: For windows things are really easy, all you have to do is to install the official [QGIS](https://www.qgis.org/en/site/forusers/download.html) distribution, once you install QGIS GDAL/OGR and also Grass should be installed as well!
+
+**PostgreSQL/PostGIS**: [EnterpriseDB](http://www.enterprisedb.com/downloads/postgres-postgresql-downloads) offers a complete package to install PostgreSQL, at the end you can also install PostGIS with the use of Stackbuilder that is included in the first installation. 
