@@ -9,7 +9,7 @@ Here I put all my, although not that extensive, knowledge about GIS tricks and t
 
 ###Installing Stuff
 
-The process to install GIS software in different computers depends heavily on the OS in question. Here are a few guides of how to install the main open-source GIS software in **Linux**, **Mac**, **Windows**
+The process to install GIS software in different computers depends heavily on the OS in question. Here are a few guides of how to install the main open-source GIS software in **Linux**, **Mac**, and **Windows**
 
 ####Mac
 **QGIS**: QGIS can be installed on a mac through the [KyngChaos](http://www.kyngchaos.com/software/qgis) compilations. Keep in mind that [GDAL](http://www.kyngchaos.com/software/frameworks#gdal_complete) and some other [Python Libraries ](http://www.kyngchaos.com/software/python) are required.
