@@ -29,3 +29,5 @@ The process to install GIS software in different computers depends heavily on th
 **QGIS and GDAL/OGR**: For windows things are really easy, all you have to do is to install the official [QGIS](https://www.qgis.org/en/site/forusers/download.html) distribution, once you install QGIS GDAL/OGR and also Grass should be installed as well!
 
 **PostgreSQL/PostGIS**: [EnterpriseDB](http://www.enterprisedb.com/downloads/postgres-postgresql-downloads) offers a complete package to install PostgreSQL, at the end you can also install PostGIS with the use of Stackbuilder that is included in the first installation. 
+
+**Geoserver**: [Geoserver](http://docs.geoserver.org/2.7.0/user/installation/win_installer.html) installation on Windows is as easy as run a .exe program, just make sure to have Java 7 on your machine!
