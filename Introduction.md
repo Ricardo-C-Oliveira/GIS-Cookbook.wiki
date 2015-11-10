@@ -18,7 +18,7 @@ The process to install GIS software in different computers depends heavily on th
 
 **PostgreSQL/PostGIS**: The easiest way to get a PostgreSQL server running on a Mac is through [PostgresAPP](http://postgresapp.com/) application, just download and run it! To get PostGIS just run `brew install postgis` on the terminal. When it comes to PorgreSQL's GUIs I had a bad experience with [PgAdmin3](http://www.pgadmin.org/download/macosx.php) but you may have a better experience though. Personally, I use [Postico](https://eggerapps.at/postico/).
 
-**Geoserver**: To get Geoserver on a Mac is easy and hard at the same time, it is easy to [download](http://docs.geoserver.org/latest/en/user/installation/osx_installer.html) Geoserver but it is difficult to find the Java 7 dmg. Hopefully this [link](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html will simplify things a little bit.
+**Geoserver**: To get Geoserver on a Mac is easy and hard at the same time, it is easy to [download](http://docs.geoserver.org/latest/en/user/installation/osx_installer.html) Geoserver but it is difficult to find the Java 7 dmg. Hopefully this [link](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) will simplify things a little bit.
 
 ####Linux(Ubuntu)
 **QGIS**: On ubuntu it is easy to get both stable and unstable version of QGIS, all you have to do is to edit the `/etc/apt/sources.list` with the proper source from [here](https://www.qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu).
