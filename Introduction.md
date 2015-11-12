@@ -28,7 +28,7 @@ The process to install GIS software in different computers depends heavily on th
 **PostgreSQL/PostGIS**: Everything you need to know to run a PortgreSQL server on Ubuntu is nicely described [here](https://help.ubuntu.com/community/PostgreSQL). Make sure to set the password for the `postgres` user, other wise you may have trouble at the beginning.
 
 ####Windows
-**QGIS and GDAL/OGR**: For windows things are really easy, all you have to do is to install the official [QGIS](https://www.qgis.org/en/site/forusers/download.html) distribution, once you install QGIS GDAL/OGR and also Grass should be installed as well!
+**QGIS and GDAL/OGR**: For windows things are really easy, all you have to do is to install the official [QGIS](https://www.qgis.org/en/site/forusers/download.html) distribution, GDAL/OGR and GRASS will be installed along as well!
 
 **PostgreSQL/PostGIS**: [EnterpriseDB](http://www.enterprisedb.com/downloads/postgres-postgresql-downloads) offers a complete package to install PostgreSQL, at the end you can also install PostGIS with the use of Stackbuilder that is included in the first installation. 
 
