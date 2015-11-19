@@ -1,3 +1,8 @@
+**Get information about a raster dataset:**  
+**[gdalinfo](http://www.gdal.org/gdalinfo.html)**     
+`gdalinfo myRaster.tif`
+
 **Convert between formats:**  
-**[ogr2ogr](http://www.gdal.org/ogr2ogr.html)**     
-`ogr2ogr -f "GeoJSON" input.shp output.json`
+**[gdal_translate](http://www.gdal.org/gdal_translate.html)**     
+`gdal_translate -of GTiff input.ovr output.tif`
+
