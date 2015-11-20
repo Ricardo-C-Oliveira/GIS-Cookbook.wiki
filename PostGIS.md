@@ -27,3 +27,5 @@ select ST_MakeLine(geom,fire_geom), fire_station
 from bus_dfd_dist
 group by geom, fire_geom, fire_station;
 ```
+The final result looks like this:
+![bus_dfd_dist](https://cloud.githubusercontent.com/assets/12177731/11307759/623f4d14-8f77-11e5-9de9-75703bed1323.png)
