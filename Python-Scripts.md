@@ -72,11 +72,6 @@ for pt in ptsLyr:
     ptY = float(str(ptGeom).split(' ')[2].strip(')'))
     ptDict[ptID] = [ptX,ptY]
 
-# based on http://gis.stackexchange.com/questions/78275/convert-points-to-lines-with-python-gdal
-distDict = {}
-for i in  itertools.combinations(ptDict.values(), 2):
-    dist = Point(i[0]).distance(Point(i[1]))
-
 ptComb = map(dict, itertools.combinations(ptDict.iteritems(), 2))
 
 distDict = {}
