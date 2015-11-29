@@ -44,4 +44,48 @@ output.write('\n')
 output.write('This script took:' + str(datetime.now() - startTime) + ' to run.')
 
 output.close()
+```   
+
+**find the closest pair of points in a single point layer:**  
+```python
+from osgeo import ogr
+import itertools
+from shapely.geometry import Point
+from operator import itemgetter
+
+# Input
+pts = "./pts.shp"
+
+# Driver
+driver = ogr.GetDriverByName('ESRI Shapefile')
+
+# Open shp
+ptsDS = ogr.Open(pts)
+ptsLyr = ptsDS.GetLayer()
+
+# based on http://sciience.tumblr.com/post/101026151217/quick-python-script-for-making-voronoi-polygons
+ptDict = {}
+for pt in ptsLyr:
+    ptID = pt.GetField('id')
+    ptGeom = pt.GetGeometryRef()
+    ptX = float(str(ptGeom).split(' ')[1].strip('('))
+    ptY = float(str(ptGeom).split(' ')[2].strip(')'))
+    ptDict[ptID] = [ptX,ptY]
+
+# based on http://gis.stackexchange.com/questions/78275/convert-points-to-lines-with-python-gdal
+distDict = {}
+for i in  itertools.combinations(ptDict.values(), 2):
+    dist = Point(i[0]).distance(Point(i[1]))
+
+ptComb = map(dict, itertools.combinations(ptDict.iteritems(), 2))
+
+distDict = {}
+for i in ptComb:
+    dist = Point(i.values()[0]).distance(Point(i.values()[1]))
+    keys =  i.keys()
+    distDict[repr(i.keys())] = dist
+
+# from https://artemrudenko.wordpress.com/2013/04/12/python-finding-a-key-of-dictionary-element-with-the-highestmin-value/
+minDist = min(distDict.iteritems(), key=itemgetter(1))
+print minDist
 ```
