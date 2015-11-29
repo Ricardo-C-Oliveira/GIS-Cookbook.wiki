@@ -46,7 +46,7 @@ output.write('This script took:' + str(datetime.now() - startTime) + ' to run.')
 output.close()
 ```   
 
-**find the closest pair of points in a single point layer:**  
+**Closest Pair of Points Problem:**  
 ```python
 from osgeo import ogr
 import itertools
