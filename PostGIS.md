@@ -22,7 +22,7 @@ order by dist;
 The final result looks like this:
 ![bus_dfd_dist](https://cloud.githubusercontent.com/assets/12177731/11307759/623f4d14-8f77-11e5-9de9-75703bed1323.png)
 
-**Closes Pair of Points Problem:**   
+**Closest Pair of Points Problem:**   
 Given 10 points at random in space how can we find which pair has the smallest distance?
 
 Duplicate the point table:   
