@@ -5,7 +5,7 @@ by: Ricardo Oliveira
 
 * _Full Metal GIS_
 
-Here I put all my, although not that extensive, knowledge about GIS tricks and tips. Feel free to use it!
+These are some GIS tips and tricks that I would like to share with the community. Feel free to use it and share!
 
 ###Installing Stuff
 
