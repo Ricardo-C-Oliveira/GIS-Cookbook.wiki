@@ -64,23 +64,24 @@ ptsDS = ogr.Open(pts)
 ptsLyr = ptsDS.GetLayer()
 
 # based on http://sciience.tumblr.com/post/101026151217/quick-python-script-for-making-voronoi-polygons
+# get the coordinates for each point in the layer and put it into a dictionary
 ptDict = {}
 for pt in ptsLyr:
     ptID = pt.GetField('id')
     ptGeom = pt.GetGeometryRef()
     ptX = float(str(ptGeom).split(' ')[1].strip('('))
     ptY = float(str(ptGeom).split(' ')[2].strip(')'))
-    ptDict[ptID] = [ptX,ptY]
+    ptDict[ptID] = [ptX,ptY]  # Id is the key and coordinates are the values
 
-ptComb = map(dict, itertools.combinations(ptDict.iteritems(), 2))
+ptComb = map(dict, itertools.combinations(ptDict.iteritems(), 2))  # Create combinations, create pairs between all points
 
 distDict = {}
 for i in ptComb:
-    dist = Point(i.values()[0]).distance(Point(i.values()[1]))
+    dist = Point(i.values()[0]).distance(Point(i.values()[1]))  # Calculate the distance for all pairs
     keys =  i.keys()
-    distDict[repr(i.keys())] = dist
+    distDict[repr(i.keys())] = dist  # Put the distance for each id on a dictionary
 
 # from https://artemrudenko.wordpress.com/2013/04/12/python-finding-a-key-of-dictionary-element-with-the-highestmin-value/
-minDist = min(distDict.iteritems(), key=itemgetter(1))
+minDist = min(distDict.iteritems(), key=itemgetter(1))  # Return the smallest distance value with the id's points of that pair
 print minDist
 ```
