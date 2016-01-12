@@ -16,7 +16,7 @@ The process to install GIS software in different computers depends heavily on th
 
 **GDAL/OGR**: GDAL/OGR can be installed through [KyngChaos](http://www.kyngchaos.com/software/frameworks#gdal_complete) compilations as well.
 
-**PostgreSQL/PostGIS**: The easiest way to get a PostgreSQL server running on a Mac is through [PostgresAPP](http://postgresapp.com/) application, just download and run it! To get PostGIS just run `brew install postgis` on the terminal. When it comes to PorgreSQL's GUIs I had a bad experience with [PgAdmin3](http://www.pgadmin.org/download/macosx.php) but you may have a better experience though. Personally, I use [Postico](https://eggerapps.at/postico/).
+**PostgreSQL/PostGIS**: The easiest way to get a PostgreSQL server running on a Mac is through [PostgresAPP](http://postgresapp.com/) application, just download and run it! To get PostGIS just run `brew install postgis` on the terminal. When it comes to PostgreSQL's GUIs I had a bad experience with [PgAdmin3](http://www.pgadmin.org/download/macosx.php) but you may have luck though. Personally, I use [Postico](https://eggerapps.at/postico/).
 
 **Geoserver**: To get Geoserver on a Mac is easy and hard at the same time, it is easy to [download](http://docs.geoserver.org/latest/en/user/installation/osx_installer.html) Geoserver but it is difficult to find the Java 7 dmg. Hopefully this [link](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) will simplify things a little bit.
 
