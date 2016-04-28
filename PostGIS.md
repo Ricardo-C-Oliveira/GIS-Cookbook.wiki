@@ -1,7 +1,7 @@
 ### These are some queries that I've developed and that may be useful to someone else.
 
 **Nearest Neighbor Problem:**  
-We have two datasets, one with bus stops and another with fire stations in Denver. How to find which fire stations is the closest to a given bus stop? The queries below find which fire station is the closest to all other bus stops and draw a line between those for visualization purposes.
+We have two datasets, one with bus stops and another with fire stations in Denver. How to find which fire stations is the closest to a given bus stop? The query below find which fire station is the closest to each bus stop and draw a line between those for visualization purposes.
 
 ```sql
 create table closest_fire_bus as
